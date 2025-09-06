@@ -27,3 +27,13 @@ inline fun RecyclerView.setItemClickListener(crossinline action: (View, Int) -> 
         })
     )
 }
+
+/** Makes the view visible. */
+fun View.visible() {
+    visibility = View.VISIBLE
+}
+
+/** Hides the view and frees its space. */
+fun View.gone() {
+    visibility = View.GONE
+}
